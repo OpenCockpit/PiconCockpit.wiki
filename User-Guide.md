@@ -10,7 +10,7 @@
 
 ## Installation
 
-Install the package `enigma2-plugin-extensions-piconcockpit` and restart Enigma2. It needs an internet connection and `enigma2-plugin-systemskins-fontcockpit` for the fonts, which is installed with it. PiconCockpit is in the **plugin menu**.
+Install the package `enigma2-plugin-extensions-piconcockpit` and restart Enigma2. PiconCockpit is in the **plugin menu**.
 
 ## Choosing a picon set
 
